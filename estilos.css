@@ -1,0 +1,152 @@
+/* =====================================================
+   VARIABLES DE COLOR (Estilo Zaun / Urgot)
+   ===================================================== */
+
+:root {
+    --verde-zaun: #00FF88;
+    --verde-oscuro: #0f3d2e;
+    --negro-profundo: #0a0f0d;
+    --gris-oscuro: #1b1f1c;
+}
+
+/* =====================================================
+   BASE
+   ===================================================== */
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: var(--negro-profundo);
+    color: #e0ffe9;
+}
+
+/* Header con fondo oscuro */
+header {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Logo y título alineados */
+.header-contenido {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.logo {
+    width: 50px;
+}
+
+#titulo-principal {
+    color: var(--verde-zaun);
+}
+
+.descripcion {
+    color: #a2f5c6;
+}
+
+/* =====================================================
+   MENÚ
+   ===================================================== */
+
+nav ul {
+    display: flex;
+    justify-content: center;
+    list-style: none;
+    padding: 10px;
+    margin: 0;
+    background-color: var(--verde-oscuro);
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+}
+
+nav a:hover {
+    background-color: black;
+    color: var(--verde-zaun);
+}
+
+/* =====================================================
+   SECCIONES
+   ===================================================== */
+
+.seccion {
+    display: none;
+    padding: 25px;
+    background-color: var(--gris-oscuro);
+    margin: 20px;
+    border-left: 4px solid var(--verde-zaun);
+    border-radius: 8px;
+}
+
+.seccion:target {
+    display: block;
+}
+
+.contenedor-general:not(:has(:target)) #inicio {
+    display: block;
+}
+
+/* =====================================================
+   CONTENIDO
+   ===================================================== */
+
+.subtitulo {
+    color: var(--verde-zaun);
+}
+
+.bloque-texto p {
+    color: #caffde;
+}
+
+/* =====================================================
+   CAMPEONES
+   ===================================================== */
+
+.campeon {
+    border: 1px solid var(--verde-zaun);
+    padding: 15px;
+    margin: 15px 0;
+    background-color: #121a17;
+    border-radius: 6px;
+}
+
+.destacado {
+    border: 2px solid #00ffcc;
+}
+
+/* Selector hijo directo */
+article > h3 {
+    color: var(--verde-zaun);
+}
+
+/* Selector adyacente */
+h3 + p {
+    font-style: italic;
+}
+
+/* Selector atributo */
+a[href^="https"] {
+    font-weight: bold;
+    color: var(--verde-zaun);
+}
+
+/* Hover enlaces */
+a:hover {
+    color: white;
+}
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+
+footer {
+    background-color: black;
+    color: var(--verde-zaun);
+    text-align: center;
+    padding: 12px;
+}
